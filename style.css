@@ -1,0 +1,142 @@
+body {
+    background-color: #cd173b !important;
+    height: 100%;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: "Funnel Display", sans-serif !important;
+ 
+}
+
+/* White Styling */
+#div1 {
+    color: rgb(255, 255, 255);
+}
+
+/* External CSS to center general items */
+.cen {
+    text-align: center !important;
+    align-items: justify !important;
+}
+
+.white {
+    color: #1f6012;
+}
+
+
+/* hr padding fixes a bug*/
+hr {
+    padding-right: 20px !important;
+    width: 100% !important; 
+}
+
+img {
+    width: 70px;
+}
+
+
+/* For more contro */
+.funnel_dis {
+    font-family: Funnel Display;
+}
+
+.header {
+    font-size: 60px;
+    font-family: Sour Gummy;
+}
+
+
+
+/* Overall Card Styling */
+.card {
+    background: #96BD63 !important;
+    border-radius: 8px;
+    margin: 20px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-family: Funnel Display;
+    
+  }
+
+input {
+  border-radius: 8px !important;
+  border: 1px solid #a8f484 !important;
+  padding: 6px !important;
+}
+
+.mar {
+    margin: 10px !important;
+}
+
+#div1_grades {
+    max-width: 93% !important;
+    margin: 0 auto !important;
+  
+}
+
+
+
+.left {
+    text-align: left !important;
+}
+
+
+.subject {
+    width: 220px !important;
+    margin: 15px !important;
+    overflow: hidden !important;
+    border-radius: 20px;
+}
+
+.justify-content-center {
+    text-align: center !important;
+}
+
+.darkgreen {
+    color: #2a4011 !important;
+}
+
+
+
+/* Alternative to <i> */
+.ital {
+    font-style: italic;
+}
+
+
+/* For Bolder yet Playful Vibes */
+.sour_gummy {
+    font-family: Sour gummy !important;
+    color: #2a4011 !important;
+}
+
+/* adjust height vertically */
+ #div2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 45vh; 
+}
+
+.pad {
+    margin-top: 12px;
+}
+
+
+#footer {
+    background-color: rgb(185, 255, 188);
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    height: 40px !important;
+    display: flex !important;
+    position: fixed !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: rgb(39, 72, 31);
+}
+
+
+
